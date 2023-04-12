@@ -1,7 +1,5 @@
 ## Overview
-- Test 1
-- Test 2
+- TODO
 
 ## PS Teams Service
-- Test 1
-- TODO: Configuring API Gateway and NameCheap
+- [DNS Validation with NameCheap Domains](https://github.com/Statsugiri/StatsugiriInfra/wiki/DNS-Validation-with-NameCheap-Domains)
