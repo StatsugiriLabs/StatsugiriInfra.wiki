@@ -2,4 +2,4 @@
 - [Deployment Walkthrough](https://github.com/Statsugiri/StatsugiriInfra/wiki/Deployment-Walkthrough)
 
 ### PS Teams Service
-- [DNS Validation with NameCheap Domains](https://github.com/Statsugiri/StatsugiriInfra/wiki/DNS-Validation-with-NameCheap-Domains)
+- [Certificate and Route 53 Configuration](https://github.com/Statsugiri/StatsugiriInfra/wiki/Certificate-and-Route53-Configuration)
