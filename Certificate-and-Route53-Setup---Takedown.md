@@ -1,5 +1,7 @@
 The following has been referenced from a [Medium](https://medium.com/swlh/register-an-external-domain-with-aws-api-gateway-using-an-aws-certificate-414a1568d162) article.
 
+# Setup
+
 ## Certificate DNS Validation
 During `PsTeamsServiceStack` deployment, the `PsTeamsServiceCert` certificate requires DNS validation. The stack will not finish deploying until the validation is completed.
 
@@ -9,3 +11,8 @@ During `PsTeamsServiceStack` deployment, the `PsTeamsServiceCert` certificate re
 
 ## Route53 Redirection with NameCheap
 Following deployment, go to "Custom domain names" in the API Gateway console. Note the API Gateway domain name under the domain. Create a new CName record with your subdomain as host and aforementioned domain name as the value. DNS propagation may take up to 30 minutes.
+
+# Takedown
+
+1. Remove the CName records from your domain in the NameCheap console.
+2. Verify your certificate has been deleted. If the console provides an error about Cloudfront resources in use, please wait up to 20 minutes for the certificate to disassociate from the resource.
