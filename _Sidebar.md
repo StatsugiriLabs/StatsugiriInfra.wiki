@@ -2,4 +2,4 @@
 - [Deployment Walkthrough](https://github.com/Statsugiri/StatsugiriInfra/wiki/Deployment-Walkthrough)
 
 ### PS Teams Service
-- [Certificate and Route 53 Configuration](https://github.com/Statsugiri/StatsugiriInfra/wiki/Certificate-and-Route53-Configuration)
+- [Certificate and Route 53 Setup and Takedown](https://github.com/Statsugiri/StatsugiriInfra/wiki/Certificate-and-Route53-Setup-and-Takedown)
