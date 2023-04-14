@@ -3,7 +3,7 @@ The following has been referenced from a [Medium](https://medium.com/swlh/regist
 # Setup
 
 ## Certificate DNS Validation
-During `PsTeamsServiceStack` deployment, the `PsTeamsServiceCert` certificate requires DNS validation. The stack will not finish deploying until the validation is completed.
+During `StatsugiriApiGatewayStack` deployment, the `PsTeamsServiceCert` certificate requires DNS validation. The stack will not finish deploying until the validation is completed.
 
 1. Find the associated certificate resource in the console under AWS Certificate Manager. Note down the CNAME name and CNAME value associated with your domain.
 2. In NameCheap under "Host Records", add a new CNAME record. The host should correspond with the CNAME name and the value should correspond with the CNAME value. You may need to remove the domain appended to the end of the CNAME name (eg. `_1234.statsugiri.gg` should become `_1234`). Certain browsers (eg. Chrome) may crash when trying to copy-paste ([for example](https://twitter.com/sweetastandy/status/1441117620489515023?lang=en)). Safari has been confirmed to work without crashing.
